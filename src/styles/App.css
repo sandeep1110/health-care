@@ -1,0 +1,67 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+
+.main-content {
+  flex-grow: 1;
+  padding: 10px;
+}
+
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+/* styles/App.css */
+.app-container {
+  height: 130vh;
+  display: flex;
+  border-radius: 20px;        /* Rounded corners */
+  overflow: hidden;           /* Clip overflowing content */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05); /* Optional for soft shadow */
+  background-color: white;    /* Optional background */
+  margin: 10px;   
+  padding-bottom: 20px;            /* Adds spacing from window edges */
+}
+
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start; /* <-- Changed from center to flex-start */
+  font-size: calc(10px + 2vmin);
+  color: white;
+  padding-top: 2rem;           /* Optional: adds some spacing at the top */
+  padding-bottom: 2rem;        /* Optional: allows bottom content to breathe */
+  overflow-y: auto;            /* Ensure scroll if needed */
+}
+
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+/* styles/App.css */
+
+body {
+  background-color: rgb(210, 247, 247); /* or any color you like */
+  
+}

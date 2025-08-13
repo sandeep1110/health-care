@@ -1,0 +1,61 @@
+.sidebar {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+    width: 220px;
+    background-color: #eff8f8ce;
+    border-right: 1px solid #e0e0e0;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 15px;
+  }
+  
+  .logo {
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 40px;
+    color: #22c0f1;
+  }
+  .logo span {
+    color: #1e1e1e;
+  }
+  
+  .nav {
+    flex-grow: 0;
+  }
+  
+  .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+    font-size: 14px;
+    color: #555;
+    cursor: pointer;
+    transition: background 0.3s;
+  }
+  
+  .nav-item:hover {
+    background-color: #f0f8ff;
+  }
+  
+  .nav-item.active {
+    background-color: #22c0f1;
+    color: #fff;
+  }
+  
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+  
+  .bottom-links {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .bottom-link{
+    margin-top: 300px;
+    top: 100%;
+  }

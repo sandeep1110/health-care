@@ -1,0 +1,205 @@
+
+.dashboard {
+  display: flex;
+  gap: 20px;
+  padding: 10px;
+  height: 100vh;
+  background-color: white;
+  box-sizing: border-box;
+  overflow: visible;
+}
+
+.left-panel, .right-panel {
+  flex: 1;
+  background: white;
+  border-radius: 10px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.body-status {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  max-width: 100%;
+  overflow: visible;
+}
+
+.body-img {
+  width: 400px;
+  height: 400px;
+  flex-shrink: 0;
+}
+
+.health-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  flex-grow: 1;
+  max-width: 100%;
+  overflow: visible;
+}
+
+.activity-section h3 {
+  margin-bottom: -40px;
+  padding:10px;
+  font-size: 1.2rem;
+  margin-right:5px;
+  color: #333;
+  top:10%;
+}
+
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+ 
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+.calendar-container,
+.dentist-section,
+.physiotherapist-section,
+.upcoming-section {
+  background: #f3f4f6;
+  border-radius: 10px;
+  padding: 12px;
+  overflow: visible;
+}
+
+.calendar-container {
+  flex: 1.2;
+}
+
+.dentist-section,
+.physiotherapist-section {
+  flex: 1;
+}
+
+.upcoming-section {
+  flex: 1;
+  overflow-y: auto;
+}
+
+.full-calendar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 0;
+  overflow-x: auto;
+}
+
+.calendar-day-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 10px;
+  min-width: 90px;
+  text-align: center;
+  box-shadow: 0 0 4px rgba(0, 0, 0, 0.05);
+}
+
+.calendar-day-header {
+  margin-bottom: 10px;
+}
+
+.day-name {
+  font-weight: 600;
+  display: block;
+}
+
+.day-number {
+  font-size: 18px;
+  margin-top: 4px;
+  display: inline-block;
+  padding: 4px 8px;
+  border-radius: 50%;
+  background: #e0e0e0;
+}
+
+.day-number.active {
+  background-color: #4e6cff;
+  color: #fff;
+}
+
+.day-slots {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.slot-box {
+  background: #e5e7eb;
+  padding: 4px;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.slot-box.selected {
+  background: #4e6cff;
+  color: white;
+}
+
+.right-panel .upcoming-section::-webkit-scrollbar {
+  width: 4px;
+}
+
+.right-panel .upcoming-section::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 10px;
+}
+
+
+@media (max-width: 1024px) {
+  .dashboard {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .left-panel,
+  .right-panel {
+    width: 100%;
+    padding: 16px;
+  }
+
+  .body-status {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .body-img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+  }
+
+  .health-cards {
+    width: 100%;
+    align-items: center;
+  }
+}
+
+@media (max-width: 600px) {
+  .dashboard {
+    padding: 8px;
+  }
+
+  .left-panel,
+  .right-panel {
+    padding: 12px;
+  }
+
+  .body-img {
+    max-width: 220px;
+  }
+
+  .activity-section h3,
+  .right-panel h3 {
+    font-size: 1rem;
+  }
+}

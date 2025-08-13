@@ -1,0 +1,196 @@
+:root {
+  --primary-color: #007bff;
+  --primary-light: #e0f0ff;
+  --primary-dark: #0056b3;
+  --text-color: #444;
+  --text-light: #666;
+  --bg-light: #f5f5f5;
+  --bg-lighter: #f0f0f0;
+  --shadow-color: rgba(0, 0, 0, 0.05);
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+.right-panel {
+  background: white;
+  border-radius: 16px;
+  padding: 20px;
+  width: 100%;
+  max-width: 400px;
+  box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+  font-family: 'Segoe UI', sans-serif;
+  box-sizing: border-box;   /* important */
+  max-height: 600px;         /* optional, controls height */
+  overflow-y: hidden;          /* scroll only if needed */
+  overflow-x: hidden;        /* no horizontal scroll */
+}
+
+
+.calendar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.calendar-header h4 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+.calendar-controls button {
+  margin-left: 8px;
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  color: #888;
+  transition: color 0.3s ease;
+  padding: 4px 8px;
+  border-radius: 6px;
+}
+
+.calendar-controls button:hover,
+.calendar-controls button:focus {
+  color: var(--primary-dark);
+  outline: none;
+  background-color: var(--primary-light);
+  box-shadow: 0 0 5px var(--primary-light);
+}
+
+.calendar-days {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  text-align: center;
+  margin: 15px 0;
+  font-weight: 600;
+  color: var(--text-light);
+  user-select: none;
+}
+
+.calendar-day span {
+  display: block;
+  font-size: 0.9rem;
+}
+
+.date {
+  margin-top: 6px;
+  display: inline-block;
+  width: 36px;
+  height: 36px;
+  line-height: 36px;
+  border-radius: 50%;
+  font-weight: 600;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.date:hover:not(.active) {
+  background-color: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+.date.active {
+  background-color: var(--primary-color);
+  color: white;
+  box-shadow: 0 0 8px var(--primary-color);
+}
+
+.time-slots {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.slot {
+  padding: 8px 14px;
+  border-radius: 9999px;
+  background-color: var(--bg-lighter);
+  font-size: 0.9rem;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  border: 1.5px solid transparent;
+}
+
+.slot:hover:not(.selected) {
+  background-color: var(--primary-light);
+  color: var(--primary-color);
+  border-color: var(--primary-color);
+}
+
+.slot.selected {
+  background-color: var(--primary-light);
+  color: var(--primary-color);
+  font-weight: 700;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 6px var(--primary-light);
+}
+
+.appointments {
+  margin-bottom: 24px;
+}
+
+.appointment {
+  background-color: var(--bg-lighter);
+  border-radius: 12px;
+  padding: 14px 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: background-color 0.3s ease;
+}
+
+.appointment.dentist {
+  background-color: var(--primary-color);
+  color: white;
+  box-shadow: 0 2px 8px var(--primary-color);
+}
+
+.appointment p {
+  font-weight: 700;
+  margin: 0;
+  font-size: 1rem;
+}
+
+.appointment small {
+  font-size: 0.8rem;
+  opacity: 0.85;
+}
+
+.upcoming h4 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: var(--primary-dark);
+}
+
+.upcoming-item {
+  background-color: var(--bg-light);
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+  transition: background-color 0.3s ease;
+  cursor: default;
+}
+
+.upcoming-item:hover {
+  background-color: var(--primary-light);
+}
+
+.upcoming-item p {
+  margin: 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--text-color);
+}
+
+.upcoming-item small {
+  font-size: 0.8rem;
+  color: var(--text-light);
+}
